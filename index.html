@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор обмена валют</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Калькулятор обмена валют</h1>
+    <p class="subtitle">Конвертация по актуальному курсу</p>
+
+    <div class="row">
+      <label for="amount">Сумма</label>
+      <input type="number" id="amount" value="1" min="0" step="any" inputmode="decimal" />
+    </div>
+
+    <div class="row pair">
+      <div class="col">
+        <label for="from">Из</label>
+        <select id="from"></select>
+      </div>
+
+      <button id="swap" type="button" title="Поменять местами" aria-label="Поменять местами">⇄</button>
+
+      <div class="col">
+        <label for="to">В</label>
+        <select id="to"></select>
+      </div>
+    </div>
+
+    <button id="convert" type="button" class="primary">Конвертировать</button>
+
+    <div id="result" class="result" aria-live="polite"></div>
+    <div id="rate" class="rate"></div>
+    <div id="status" class="status"></div>
+  </main>
+
+  <footer class="footer">
+    Источник курсов: <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">exchangerate-api.com</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
